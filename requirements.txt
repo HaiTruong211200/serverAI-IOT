@@ -1,0 +1,5 @@
+tensorflow
+joblib
+flask
+flask-cors
+numpy
